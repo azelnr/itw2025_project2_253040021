@@ -1,0 +1,67 @@
+:root {
+  --color-black: #1a1a1a; /* Hitam gelap untuk Body/Navbar */
+  --color-light-gray: #2c2c2c; /* Abu muda untuk Section/Card */
+  --color-primary-blue: #007bff; /* Biru standar Bootstrap */
+  --color-white: #f8f9fa; /* Putih/Light */
+  --color-muted: #adb5bd; /* Teks Sekunder/Muted */
+}
+
+/* Pengaturan Dasar Dark Mode */
+body {
+  background-color: var(--color-black);
+  color: var(--color-white);
+}
+
+/* Warna Latar Belakang Section/Card (Abu Muda) */
+.bg-light {
+  background-color: var(--color-light-gray) !important;
+  color: var(--color-white);
+}
+.bg-dark-custom {
+  /* Digunakan untuk elemen yang harus lebih gelap (misalnya footer) */
+  background-color: #343a40 !important;
+}
+.card {
+  background-color: var(--color-light-gray);
+  border-color: #495057;
+}
+
+/* Warna Primer (Biru) */
+.text-primary {
+  color: var(--color-primary-blue) !important;
+}
+.btn-primary {
+  background-color: var(--color-primary-blue);
+  border-color: var(--color-primary-blue);
+}
+.btn-outline-primary {
+  color: var(--color-primary-blue);
+  border-color: var(--color-primary-blue);
+}
+.btn-outline-primary:hover {
+  background-color: var(--color-primary-blue);
+  color: var(--color-white) !important;
+}
+
+/* Input Fields */
+.form-control {
+  background-color: var(--color-black); /* Lebih gelap dari card */
+  color: var(--color-white);
+  border-color: #495057;
+}
+
+/* Text Muted */
+.text-muted {
+  color: var(--color-muted) !important;
+}
+
+/* Navbar: Menggunakan Hitam */
+.navbar {
+  background-color: var(--color-black) !important;
+}
+
+/* PERAPIAN: Padding Section yang lebih terkontrol */
+section {
+  padding-top: 5rem !important;
+  padding-bottom: 5rem !important;
+}
